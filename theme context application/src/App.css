@@ -1,0 +1,234 @@
+.nav{
+    width: 100dw;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #DBE1FF;
+    gap: 30px;
+    position:fixed ;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+.btn{
+  margin-left: 500px;
+  padding-bottom: 10px;
+}
+
+
+section{
+    margin-top: 50px;
+}
+.home:hover{
+    color: #0053DB;
+    cursor: pointer;
+}
+.home {
+      position: relative; 
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+      text-decoration: none;
+      padding-bottom: 5px; 
+      cursor: pointer;
+    }
+
+    
+    .home::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 3px;         
+      bottom: 0;
+      left: 0;
+      background-color: #0076ff; 
+      
+      transform: scaleX(0);       
+      transform-origin: right;     
+      transition: transform 0.3s ease-out; 
+    }
+
+    .home:hover::after {
+      transform: scaleX(1); 
+    }
+.service:hover{
+    color: #0053DB;
+    cursor: pointer;
+}
+.service {
+      position: relative; 
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+      text-decoration: none;
+      padding-bottom: 5px; 
+      cursor: pointer;
+    }
+
+    
+    .service::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 3px;         
+      bottom: 0;
+      left: 0;
+      background-color: #0076ff; 
+      
+      transform: scaleX(0);       
+      transform-origin: right;     
+      transition: transform 0.3s ease-out; 
+    }
+
+    .service:hover::after {
+      transform: scaleX(1); 
+    }
+.about:hover{
+    color: #0053DB;
+    cursor: pointer;
+}
+.about {
+      position: relative; 
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+      text-decoration: none;
+      padding-bottom: 5px; 
+      cursor: pointer;
+    }
+
+    
+    .about::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 3px;         
+      bottom: 0;
+      left: 0;
+      background-color: #0076ff; 
+      
+      transform: scaleX(0);       
+      transform-origin: right;     
+      transition: transform 0.3s ease-out; 
+    }
+
+    .about:hover::after {
+      transform: scaleX(1); 
+    }
+.contact:hover{
+    color: #0053DB;
+    cursor: pointer;
+}
+.contact {
+      position: relative; 
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+      text-decoration: none;
+      padding-bottom: 5px; 
+      cursor: pointer;
+    }
+
+    
+    .contact::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 3px;         
+      bottom: 0;
+      left: 0;
+      background-color: #0076ff; 
+      
+      transform: scaleX(0);       
+      transform-origin: right;     
+      transition: transform 0.3s ease-out; 
+    }
+
+    .contact:hover::after {
+      transform: scaleX(1); 
+    }
+
+.main{
+    background-color: #A3C9FF;
+    width: 100dvw;
+    height: 91dvh;
+    display: flex;
+    justify-content: space-evenly;
+  overscroll-behavior-x: none;
+  overflow-x: hidden;
+
+}
+.main-content{
+    width: 40%;
+    height: 70%;
+    background-color: #EEF0FF;
+    margin-top: 60px;
+    padding-top: 130px;
+    padding-left: 80px;
+}
+button{
+    background-color: #0053DB;
+    color: white;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.demo{
+    margin-left: 5px;
+}
+button:hover{
+    background-color: white;
+    color: #0053DB;
+    cursor: pointer;
+    
+}
+
+.main-pic{
+    width: 40%;
+    height: 90%;
+    /* background-color: #293381; */
+    margin-top: 30px;
+    object-fit: cover;
+   
+
+}
+img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+
+}
+
+.srvce{
+  /* margin-top: 1500px; */
+  width: 100dvw;
+  height: 500px;
+   overflow-x: hidden;
+  background-color: #DBE1FF;
+ 
+} 
+.prices{
+   display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.rglr{
+  width: 100px;
+  height: 200px;
+  background-color: #384ebf;
+
+}
+.populr{
+   width: 100px;
+  height: 200px;
+  background-color: #384ebf;
+}
+.cutm{
+   width: 100px;
+  height: 200px;
+  background-color: #384ebf;
+}
