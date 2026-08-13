@@ -4,7 +4,7 @@ import './App.css'
 import ContextProvider from './contexts/provider'
 import Theme from './components/navbar'
 import Home from './components/home'
-import Service from './components/services'
+
 
 function App() {
   const [count, setCount] = useState(0)
